@@ -79,7 +79,7 @@ The loader itself - Arc 5.0.0 is rebuilt from the ground up on a new engine writ
 * **Rescue toolbox** - edit cmdline and synoinfo, add a user or change a password, force-enable SSH, clear blocked IPs, backup, restore and recovery, clone the loader to another disk, Format Disks and more
 
 > [!IMPORTANT]
-> Coming from Arc 4.x? Please **write the new boot image** instead of updating: replace the boot image (VM) or flash your USB stick again with `arc-5.0.0.img.zip`, then set up the loader once more. Save your configuration first (a backup in Arc Control, or `user-config.yml` from the first partition of the old stick). Your DSM, its settings and your data stay as they are.
+> Coming from Arc 4.x? Please **write the new boot image** instead of updating: replace the boot image (VM) or flash your USB stick again with the latest `arc-<version>.img.zip`, then set up the loader once more. Save your configuration first (a backup in Arc Control, or `user-config.yml` from the first partition of the old stick). Your DSM, its settings and your data stay as they are.
 
 <sub><a href="https://github.com/AuxXxilium/arc">Repository</a> ·
 <a href="https://github.com/AuxXxilium/arc/releases/latest">Releases</a></sub>
@@ -107,7 +107,7 @@ The evolution of Arc - the Arc Loader, set up entirely from your browser.
 * **Works offline** - everything it needs is on the loader disk
 
 > [!IMPORTANT]
-> Arx 2.0.0 is a major release: please **write the new boot image** (`arx-2.0.0.img.zip`) instead of updating, then set up the loader once more. Save `loader.json` from the first partition of the old stick or a backup in Arc Control first; DSM and your data stay as they are.
+> Coming from Arx 1.x? Arx 2 is a major release: please **write the new boot image** (the latest `arx-<version>.img.zip`) instead of updating, then set up the loader once more. Save `loader.json` from the first partition of the old stick or a backup in Arc Control first; DSM and your data stay as they are.
 
 <sub><a href="https://github.com/AuxXxilium/arx">Repository</a> ·
 <a href="https://github.com/AuxXxilium/arx/releases/latest">Releases</a></sub>
@@ -143,7 +143,7 @@ Custom DSM kernels that add back the hardware Synology's own kernel never knew a
 * **Kernel 5.10.55 ABI** - stays compatible with DSM's prebuilt modules (parts backported from Linux 6.18)
 * **Targets** - epyc7002 for DSM 7.2, 7.3 and 7.4; geminilakenk, r1000nk and v1000nk for DSM 7.3 and 7.4; epyc7003, epyc7003ntb (PAS7700, beta) and icelaked for DSM 7.4
 * **Newest GPU support** - Linux 6.18's i915, xe and amdgpu on one graphics core for hardware transcoding: Intel from 6th gen up to Core Ultra 300 (Lunar, Panther and Wildcat Lake) and the Arc A and B series, AMD up to RX 9000 and Ryzen AI 300 *(headless - video and compute, no display output)*
-* **Official or custom** - in Arc you pick the kernel under Kernel on the Model step; Synology's official kernel keeps the older 6.5 graphics backport (Intel up to Arrow Lake and Arc A-series, AMD up to RX 7000). Arx always uses the custom kernel
+* **Official or custom** - in Arc you pick the kernel under Kernel on the Model step; Synology's official kernel keeps the older 6.5 graphics backport (Intel up to Arrow Lake and Arc A-series, AMD up to RX 7000). Meteor Lake and Arrow Lake (Core Ultra 100/200) run on xe with the custom kernel and on i915 with the official one. Arx always uses the custom kernel
 * **NVIDIA through the driver package** - the [Syno NVIDIA Driver](#nvidia) builds its driver against each custom kernel, so a new kernel needs matching driver payloads: keep the loader and the package up to date together
 * **Huge network driver set** - Realtek 2.5G/5G, Intel, Aquantia, Mellanox, Broadcom, Solarflare, QLogic, Marvell and many USB adapters, plus WireGuard and modern TCP congestion algorithms
 * **Storage & sensors** - MegaRAID, mpt3sas, smartpqi, hpsa, aacraid and more, with a broad hwmon set for temperatures and fan control
