@@ -8,6 +8,7 @@
 
 Boot loaders and apps for DSM, a full hypervisor, a browser strategy game, a time tracking app and a shared UI kit.
 
+[![nDesk](https://img.shields.io/badge/help_%26_community-nDesk-0D9488?style=for-the-badge)](https://ndesk.xpenology.tech)
 [![Discord](https://img.shields.io/discord/639072565155069962?style=for-the-badge&logo=discord&label=Discord)](https://discord.auxxxilium.tech)
 [![Wiki](https://img.shields.io/badge/read_first-blue?style=for-the-badge&label=wiki&color=%230066CC)](https://xpenology.tech/wiki)
 
@@ -25,6 +26,7 @@ Boot loaders and apps for DSM, a full hypervisor, a browser strategy game, a tim
 | <img src="https://img.shields.io/badge/-Kernel-5B21B6?style=flat-square" height="18"> | [**Arc Custom Kernel**](#kernel) - DSM kernels with modern GPU, network and storage drivers | [Repo](https://github.com/AuxXxilium/arc-custom) |
 | <img src="https://img.shields.io/badge/-Connect-10B981?style=flat-square" height="18"> | [**Arc Connect**](#connect) *(beta)* - reach your NAS from anywhere without port forwarding | - |
 | <img src="https://img.shields.io/badge/-Web-2563EB?style=flat-square" height="18"> | [**Arc Web Management**](#web) - config backup, free DDNS, live monitoring and benchmarks | [Portal](https://arc.auxxxilium.tech) |
+| <img src="https://img.shields.io/badge/-nDesk-0D9488?style=flat-square" height="18"> | [**nDesk**](#ndesk) - the community and support platform: release news, forum, helpdesk and voice | [Open](https://ndesk.xpenology.tech) |
 
 <h4 align="center">🖥️ DSM Apps - install from Package Center → Community</h4>
 
@@ -191,6 +193,26 @@ A hosted portal for your Arc systems - config backup, free DDNS, live monitoring
 
 <br>
 
+<a id="ndesk"></a>
+
+### <img src="https://img.shields.io/badge/-nDesk-0D9488?style=flat-square" height="20"> nDesk
+
+The home of the Arc community and the place to get help - channels, a forum, a helpdesk and voice in one site.
+
+<p align="center"><img src="screenshots/ndesk.png" width="600" alt="nDesk with the arc-release channel (demo data)"></p>
+
+* **Release news** - announcement channels for Arc, Arx and Ignis, plus results from Arc Benchmark in #benchmark
+* **Topic channels in English and German** - Arc & Arx, Apps & More, Ignis HV and Offtopic, with replies, mentions, reactions and Markdown
+* **Forum** - questions and guides, one post per topic; the author or the team marks the answer, and similar posts show up while you write
+* **Helpdesk** - private tickets only you and the team see, with a status that moves along as you reply
+* **Voice and video** - voice channels with camera and screen sharing, encrypted end to end in the browser
+* **Stays with you** - a bell for mentions, replies, direct messages and ticket updates; installs as an app with push notifications
+* **Five languages** - English, German, French, Spanish and Russian
+
+<sub>🌐 <a href="https://ndesk.xpenology.tech">ndesk.xpenology.tech</a></sub>
+
+<br>
+
 <h2 align="center">🖥️ DSM Apps</h2>
 
 <p align="center"><b>The following install directly in DSM. Add the package source once, then find them in Package Center → Community.<br>Updates then arrive through Package Center like any other app - no manual <code>.spk</code> download needed.</b></p>
@@ -299,6 +321,8 @@ Run large language models on your NAS, accelerated by its GPU, and chat with the
 
 Run a real NVIDIA GPU on your NAS - install the driver from DSM and pass it into Docker.
 
+<p align="center"><img src="screenshots/nvidia.png" width="600" alt="NVIDIA Driver app with a Quadro P4000"></p>
+
 **Linux 5.x only** - needs a DSM kernel 5.10.55 platform: `epyc7002`, `epyc7003`, `geminilakenk`, `icelaked`, `r1000nk` or `v1000nk`. It does not install on 4.4 platforms.
 
 * **Installs as a normal DSM package** - a small `.spk` that fetches the driver on demand instead of bundling it
@@ -323,7 +347,10 @@ Run a real NVIDIA GPU on your NAS - install the driver from DSM and pass it into
 
 A modern, fully hardware-accelerated FFmpeg for DSM - Intel Quick Sync, AMD VCN and NVIDIA NVENC in one package.
 
-* **FFmpeg 8.1.2 for DSM** - installs *alongside* DSM and never patches or replaces Synology's own ffmpeg
+<p align="center"><img src="screenshots/vcrt.png" width="600" alt="Video Compute Runtime on an Intel Wildcat Lake GPU"></p>
+
+* **Its own DSM app** - shows the FFmpeg version, the detected GPU, its acceleration methods, encoders and decoders, and converts videos in the background, by hand or automatically
+* **FFmpeg 8.1 for DSM** - installs *alongside* DSM and never patches or replaces Synology's own ffmpeg
 * **Intel Quick Sync & VAAPI** - iHD and i965 drivers, Media Driver, oneVPL and OpenCL, with a legacy fallback so Gen8–Gen11 (Skylake → Ice Lake, Gemini Lake, Jasper Lake) get QSV too
 * **AMD acceleration** - Mesa radeonsi VAAPI with VCN decode *and* encode, RADV Vulkan and AMF, covering Polaris through RDNA 4, including Ryzen integrated graphics
 * **NVIDIA NVENC / NVDEC / CUDA** - compiled in, working through the NVIDIA driver package
@@ -457,6 +484,7 @@ Write the loader image to a USB stick with **[Arc/Arx Flash](https://github.com/
 <div align="center">
 
 [![Stars](https://img.shields.io/github/stars/AuxXxilium/arc?style=for-the-badge&logo=github)](https://github.com/AuxXxilium/arc)
+[![nDesk](https://img.shields.io/badge/help_%26_community-nDesk-0D9488?style=for-the-badge)](https://ndesk.xpenology.tech)
 [![Discord](https://img.shields.io/discord/639072565155069962?style=for-the-badge&logo=discord&label=Discord)](https://discord.auxxxilium.tech)
 
 </div>
