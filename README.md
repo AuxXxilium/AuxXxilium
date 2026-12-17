@@ -67,7 +67,7 @@ Boot loaders and apps for DSM, a full hypervisor, a browser strategy game, a tim
 
 The loader itself - Arc 5.0.0 is rebuilt from the ground up on a new engine written in Go and is set up entirely in its web interface. It turns almost any x64 PC, mini-PC or VM into a DSM 7.x box.
 
-<p align="center"><img src="screenshots/arc.png" width="600" alt="Arc web UI in advanced mode"></p>
+<p align="center"><img src="screenshots/arc.png" width="600" alt="Arc web UI, model step"></p>
 
 * **Setup in the browser** - Choose Model → Build Loader → Boot Loader at `http://<loader-ip>:7080`; the machine's screen shows that address and can retry the network, set a fixed address or show the start log
 * **Hardware-aware model picker** - shows the models that fit your machine, says why a platform does not, and a platform card lists what each kernel supports, graphics included
@@ -93,7 +93,7 @@ The loader itself - Arc 5.0.0 is rebuilt from the ground up on a new engine writ
 
 The evolution of Arc - the Arc Loader, set up entirely from your browser.
 
-<p align="center"><img src="screenshots/arx.png" width="600" alt="Arx web UI in advanced mode"></p>
+<p align="center"><img src="screenshots/arx.png" width="600" alt="Arx web UI, model step"></p>
 
 * **Setup in the browser** - a few simple steps with Back and Next, in plain words; the screen on the machine tells you which address to open
 * **Arc at its core** - the same proven setup and build logic as the Arc Loader
