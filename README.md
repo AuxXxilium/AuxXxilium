@@ -9,7 +9,7 @@
 Boot loaders and apps for DSM, a full hypervisor, a browser strategy game, a time tracking app and a shared UI kit.
 
 [![nDesk](https://img.shields.io/badge/help_%26_community-nDesk-0D9488?style=for-the-badge)](https://ndesk.xpenology.tech)
-[![Wiki](https://img.shields.io/badge/read_first-blue?style=for-the-badge&label=wiki&color=%230066CC)](https://xpenology.tech/wiki)
+[![Wiki](https://img.shields.io/badge/read_first-blue?style=for-the-badge&label=wiki&color=%230066CC)](https://xpenology.tech/documentation)
 
 </div>
 
@@ -19,7 +19,7 @@ Boot loaders and apps for DSM, a full hypervisor, a browser strategy game, a tim
 
 | Project | What it is | Links |
 | :-- | :-- | :-- |
-| <img src="https://img.shields.io/badge/-Arc-FF0000?style=flat-square" height="18"> | [**Arc**](#arc) - Redpill loader, rebuilt from the ground up for 5.0.0, that turns almost any x64 PC, mini-PC or VM into a DSM box from your browser | [Repo](https://github.com/AuxXxilium/arc) · [Download](https://github.com/AuxXxilium/arc/releases/latest) |
+| <img src="https://img.shields.io/badge/-Arc-FF0000?style=flat-square" height="18"> | [**Arc**](#arc) - Redpill loader, that turns almost any x64 PC, mini-PC or VM into a DSM box from your browser | [Repo](https://github.com/AuxXxilium/arc) · [Download](https://github.com/AuxXxilium/arc/releases/latest) |
 | <img src="https://img.shields.io/badge/-Arx-B91C1C?style=flat-square" height="18"> | [**Arx**](#arx) - the evolution of Arc, set up entirely from your browser | [Repo](https://github.com/AuxXxilium/arx) · [Download](https://github.com/AuxXxilium/arx/releases/latest) |
 | <img src="https://img.shields.io/badge/-Flash-F97316?style=flat-square" height="18"> | [**Arc/Arx Flash**](#flash) - USB writer that flashes and updates loader sticks without losing settings | [Repo](https://github.com/AuxXxilium/arc-flash) · [Download](https://github.com/AuxXxilium/arc-flash/releases/latest) |
 | <img src="https://img.shields.io/badge/-Kernel-5B21B6?style=flat-square" height="18"> | [**Arc Custom Kernel**](#kernel) - DSM kernels with modern GPU, network and storage drivers | [Repo](https://github.com/AuxXxilium/arc-custom) |
@@ -65,19 +65,19 @@ Boot loaders and apps for DSM, a full hypervisor, a browser strategy game, a tim
 
 ### <img src="https://img.shields.io/badge/-Arc-FF0000?style=flat-square" height="20"> Arc
 
-The loader itself - Arc 5.0.0 is rebuilt from the ground up on a new engine written in Go and is set up entirely in its web interface. It turns almost any x64 PC, mini-PC or VM into a DSM 7.x box.
+The loader itself, set up entirely in its web interface. It turns almost any x64 PC, mini-PC or VM into a DSM 7.x box.
 
-<p align="center"><img src="screenshots/arc.png" width="600" alt="Arc web UI, model step"></p>
+<p align="center"><img src="screenshots/arc.png" width="600" alt="Arc web UI, Model step of the setup wizard"></p>
 
-* **Setup in the browser** - Choose Model → Build Loader → Boot Loader at `http://<loader-ip>:7080`; the machine's screen shows that address and can retry the network, set a fixed address or show the start log
-* **Hardware-aware model picker** - shows the models that fit your machine, says why a platform does not, and a platform card lists what each kernel supports, graphics included
+* **Setup in the browser** - a wizard with Back and Next at `http://<loader-ip>:7080`: Model, Extras, Network, Build, then Start DSM; the machine's screen shows that address and can retry the network, set a fixed address or show the start log
+* **Hardware-aware model picker** - recommends the models that fit your machine best, says why others do not, and lists what each platform and kernel supports, graphics included
 * **Broad platform support** - apollolake, broadwell(nk/nkv2/ntbap), denverton, geminilake(nk), purley, r1000(nk), v1000(nk), epyc7002, epyc7003(ntb) and icelaked, DSM 7.2 to 7.4
-* **Selectable custom kernel** - on the 5.10 platforms, choose Synology's official kernel or the [Arc Custom Kernel](#kernel) under Kernel on the Model step; the newest GPUs need the custom one
-* **Smart add-ons** - add-ons picked for your hardware and changeable before the build; every driver module goes in, with one switch to leave the GPU drivers out
-* **Tweaks** - optional switches such as graphics card power saving (ASPM) or CPU protection (IBRS) for DSM
+* **Selectable custom kernel** - on the Linux 5.x platforms, choose the [Arc Custom Kernel](#kernel) (recommended) or Synology's official kernel on the Model step; the newest GPUs need the custom one
+* **Smart add-ons** - grouped by category, picked for your hardware and changeable before the build; every driver module goes in, with one switch to leave the GPU drivers out
+* **Hardware fixes** - optional switches such as graphics card power saving (ASPM) or CPU protection (IBRS) for DSM
 * **Web tools & remote help** - a terminal and a file manager in the browser, plus one-click remote assistance for support
-* **Updates itself** - from the GitHub release, latest or beta, or from an update file
-* **Rescue toolbox** - edit cmdline and synoinfo, add a user or change a password, force-enable SSH, clear blocked IPs, backup, restore and recovery, clone the loader to another disk, Format Disks and more
+* **Updates itself** - from the GitHub release or from an update file, and goes back to the previous version in one step
+* **Rescue toolbox** - edit cmdline and synoinfo, add a user or change a password, force-enable SSH, clear blocked addresses, restore settings, clone the loader to another disk, Format Disks and more
 
 > [!IMPORTANT]
 > Coming from Arc 4.x? Please **write the new boot image** instead of updating: replace the boot image (VM) or flash your USB stick again with the latest `arc-<version>.img.zip`, then set up the loader once more. Save your configuration first (a backup in Arc Control, or `user-config.yml` from the first partition of the old stick). Your DSM, its settings and your data stay as they are.
@@ -93,22 +93,22 @@ The loader itself - Arc 5.0.0 is rebuilt from the ground up on a new engine writ
 
 The evolution of Arc - the Arc Loader, set up entirely from your browser.
 
-<p align="center"><img src="screenshots/arx.png" width="600" alt="Arx web UI, model step"></p>
+<p align="center"><img src="screenshots/arx.png" width="600" alt="Arx web UI, Model step of the setup wizard"></p>
 
-* **Setup in the browser** - a few simple steps with Back and Next, in plain words; the screen on the machine tells you which address to open
+* **Setup in the browser** - a wizard with Back and Next, in plain words; the screen on the machine tells you which address to open
 * **Arc at its core** - the same proven setup and build logic as the Arc Loader
 * **Picks the right add-ons for you** - recognises whether it runs in a virtual machine or on real hardware, and what disks it has, and chooses to match
-* **Model picker that knows your hardware** - shows what each model supports, like integrated graphics or M.2 drives, and highlights what your computer has
+* **Model picker that knows your hardware** - recommends the models that fit your computer best and says why
 * **Always the custom kernel** - the newest graphics out of the box: Intel up to Core Ultra 300 and the Arc A and B series, AMD up to RX 9000 and Ryzen AI 300
-* **Tweaks** - optional fixes for CPU, memory, power saving, network and graphics, each a simple on/off switch
+* **Hardware fixes** - optional fixes for CPU, memory, power saving, network and graphics, each a simple on/off switch
 * **Starts DSM by itself** - once set up, switching the computer on goes straight into DSM
 * **Follows DSM updates** - if DSM updates itself, Arx patches the update's own boot files on the next start and starts DSM, with no rebuild and no network needed
-* **Updates itself** - with one click, or from a downloaded file when there is no internet
+* **Updates itself** - with one click, or from a downloaded file when there is no internet, and goes back to the previous version in one step
 * **Format Disks** - wipe disks that held another system before installing DSM
 * **Works offline** - everything it needs is on the loader disk
 
 > [!IMPORTANT]
-> Coming from Arx 1.x? Arx 2 is a major release: please **write the new boot image** (the latest `arx-<version>.img.zip`) instead of updating, then set up the loader once more. Save `loader.json` from the first partition of the old stick or a backup in Arc Control first; DSM and your data stay as they are.
+> Coming from Arx 1.x? Arx 2.x is a major release: please **write the new boot image** (the latest `arx-<version>.img.zip`) instead of updating, then set up the loader once more. Save `loader.json` from the first partition of the old stick or a backup in Arc Control first; DSM and your data stay as they are.
 
 <sub><a href="https://github.com/AuxXxilium/arx">Repository</a> ·
 <a href="https://github.com/AuxXxilium/arx/releases/latest">Releases</a></sub>
@@ -141,10 +141,10 @@ The USB writer for Arc and Arx - put a loader on a stick, and update it later wi
 
 Custom DSM kernels that add back the hardware Synology's own kernel never knew about.
 
-* **Kernel 5.10.55 ABI** - stays compatible with DSM's prebuilt modules (parts backported from Linux 6.18)
+* **DSM's own kernel ABI** - based on Synology's Linux 5.x kernel and compatible with DSM's prebuilt modules, with parts backported from a current Linux kernel
 * **Targets** - epyc7002 for DSM 7.2, 7.3 and 7.4; geminilakenk, r1000nk and v1000nk for DSM 7.3 and 7.4; epyc7003, epyc7003ntb (PAS7700, beta) and icelaked for DSM 7.4
-* **Newest GPU support** - Linux 6.18's i915, xe and amdgpu on one graphics core for hardware transcoding: Intel from 6th gen up to Core Ultra 300 (Lunar, Panther and Wildcat Lake) and the Arc A and B series, AMD up to RX 9000 and Ryzen AI 300 *(headless - video and compute, no display output)*
-* **Official or custom** - in Arc you pick the kernel under Kernel on the Model step; Synology's official kernel keeps the older 6.5 graphics backport (Intel up to Arrow Lake and Arc A-series, AMD up to RX 7000). Meteor Lake and Arrow Lake (Core Ultra 100/200) run on xe with the custom kernel and on i915 with the official one. Arx always uses the custom kernel
+* **Newest GPU support** - i915, xe and amdgpu of a current Linux kernel on one graphics core for hardware transcoding: Intel from 6th gen up to Core Ultra 300 (Lunar, Panther and Wildcat Lake) and the Arc A and B series, AMD up to RX 9000 and Ryzen AI 300 *(headless - video and compute, no display output)*
+* **Official or custom** - in Arc you pick the kernel under Kernel on the Model step; Synology's official kernel keeps an older graphics backport (Intel up to Arrow Lake and Arc A-series, AMD up to RX 7000). Meteor Lake and Arrow Lake (Core Ultra 100/200) run on xe with the custom kernel and on i915 with the official one. Arx always uses the custom kernel
 * **NVIDIA through the driver package** - the [Syno NVIDIA Driver](#nvidia) builds its driver against each custom kernel, so a new kernel needs matching driver payloads: keep the loader and the package up to date together
 * **Huge network driver set** - Realtek 2.5G/5G, Intel, Aquantia, Mellanox, Broadcom, Solarflare, QLogic, Marvell and many USB adapters, plus WireGuard and modern TCP congestion algorithms
 * **Storage & sensors** - MegaRAID, mpt3sas, smartpqi, hpsa, aacraid and more, with a broad hwmon set for temperatures and fan control
@@ -167,7 +167,7 @@ Reach your NAS from anywhere without port forwarding - a self-hosted alternative
 * **Sensors-only mode** - publish live hardware telemetry without exposing DSM at all
 * **Live status** - reports whether the tunnel is up and whether DSM is actually being served, so a dashboard can tell the difference
 * **Runs as a service** - installs with systemd units and reconnects automatically with backoff; on Arc installs the token is detected for you
-* **Set up from Arc Control** - the Arc Connect tab configures and starts the client for you
+* **Set up from Arc Control** - the Arc Connect card under Services & Patches configures and starts the client for you
 
 > [!NOTE]
 > Arc Connect is in beta. The token is the only credential in front of DSM's own login, so treat it like a password. Traffic is TLS-encrypted.
@@ -180,15 +180,15 @@ Reach your NAS from anywhere without port forwarding - a self-hosted alternative
 
 A hosted portal for your Arc systems - config backup, free DDNS, live monitoring and the community benchmark board.
 
-* **Sign in with Discord** - no extra account and no separate password to manage
+* **Sign in with nDesk** - your community account, no separate password to manage
 * **Register your systems** - add each loader's Access Token with a friendly name and see all of them in one place
-* **Config backup & restore** - your loader uploads its configuration and system info, so you can pull it back after a rebuild or a new disk
+* **Config backup & restore** - with Online backup switched on, your loader uploads its configuration and system info, so you can pull it back after a rebuild or a new disk
 * **Free ArcDNS hostname** - claim a `*.arcdns.tech` name for your NAS, with optional wildcard and a built-in connection check
 * **Live monitoring through Arc Connect** - diagnostics, resource and network views for a connected system, plus a direct link into DSM
 * **Benchmark scoreboard** - compare CPU and GPU results with the rest of the community, best result per chip
 * **Shared dark mode** - matches the look of Arc Control and the loader web config
 
-<sub>🌐 <a href="https://arc.auxxxilium.tech">arc.xpenology.tech</a></sub>
+<sub>🌐 <a href="https://arc.xpenology.tech">arc.xpenology.tech</a></sub>
 
 <br>
 
@@ -228,8 +228,10 @@ A DSM app that brings loader configuration, monitoring and hardware tuning to yo
 
 * **Edit the loader config from DSM** - model, DSM version, serial, MACs, USB VID/PID, SataDOM, cmdline and more, with config backup
 * **Add-on management** - browse, search and toggle add-ons; get notified when a loader update is available
+* **Loader updates from DSM** - update and rebuild without rebooting into the loader, and go back to the previous version
+* **Fleet** - your other DSM systems with Arc Control and your Ignis hosts at a glance, with their status and waiting updates
 * **One-click reboot into any mode** - rebuild, update, config, recovery, automated, junior or UEFI
-* **Live monitoring** - CPU, RAM, clocks, temperatures, disk I/O, full SMART per drive, NVMe, network throughput and an NVIDIA tab when a card is present
+* **Live monitoring and history** - CPU, RAM, clocks, power, temperatures, disk I/O, full SMART per drive, NVMe, network throughput and GPU, plus storage health, history and a weekly report
 * **CPU & power tuning that survives reboot** - thread count, governor, turbo, energy preference, P-core/E-core pinning and dynamic power saving
 * **Fan control** - three-point temperature curves for Full/Cool/Quiet modes with a live graph *(needs supported hardware)*
 * **Services & patches** - Arc Connect remote access, storage panel matching, HDD/SSD database, Synology Photos and Surveillance Station patches, UGREEN LED control
@@ -246,7 +248,7 @@ A DSM app that brings loader configuration, monitoring and hardware tuning to yo
 
 A standalone QEMU/KVM hypervisor packaged for DSM - virtual machines with real PCI passthrough, without Synology's Virtual Machine Manager.
 
-<p align="center"><img src="screenshots/arc-vmm.png" width="600" alt="Arc VMM virtual machines"></p>
+<p align="center"><img src="screenshots/arc-vmm.png" width="600" alt="Arc VMM with the list of virtual machines"></p>
 
 * **Full VM lifecycle** - create, edit, delete, start, shut down and force off; BIOS or UEFI, NUMA split, autostart
 * **Flexible disks** - create qcow2/raw images, reuse existing ones, or hand a whole physical disk to a guest
@@ -258,7 +260,7 @@ A standalone QEMU/KVM hypervisor packaged for DSM - virtual machines with real P
 * **Coexists with Synology VMM** - never touches its libvirtd or API
 
 > [!NOTE]
-> Arc VMM is in beta. Requires DSM 7.x on a Linux 5.x model (kernel 5.10.55: `epyc7002`, `epyc7003`, `geminilakenk`, `icelaked`, `r1000nk` or `v1000nk`) with hardware virtualization; IOMMU for passthrough.
+> Arc VMM is in beta. Requires DSM 7.x on a Linux 5.x model (`epyc7002`, `epyc7003`, `geminilakenk`, `icelaked`, `r1000nk` or `v1000nk`) with hardware virtualization; IOMMU for passthrough.
 > Designed to work flawlessly with the [Arc Custom Kernel](https://github.com/AuxXxilium/arc-custom) (`legacy`).
 
 <sub>📦 Package Center → Community → **Arc VMM**</sub>
@@ -271,19 +273,20 @@ A standalone QEMU/KVM hypervisor packaged for DSM - virtual machines with real P
 
 A container manager for DSM with its own, current Docker engine - independent of Synology's Container Manager and the Docker version it is stuck on.
 
-<p align="center"><img src="screenshots/arc-container.png" width="600" alt="Arc Container containers"></p>
+<p align="center"><img src="screenshots/arc-container.png" width="600" alt="Arc Container with the list of containers"></p>
 
 * **Current Docker engine** - Docker's own static builds, updated with the package, so compose v2, the newer mount syntax and buildx just work
+* **1-Click apps and game servers** - popular self-hosted apps and dedicated game servers, set up with one click
 * **Containers** - create with a guided editor (ports, mounts, environment, devices, limits), start, stop, restart, pause, inspect and remove; change restart policy and limits without recreating
 * **Compose projects** - edit, bring up, take down, update and read the logs of a whole stack
 * **Images, volumes & networks** - pull with Docker Hub search and tag browser, bridge and macvlan networks, registry sign-in and mirrors
 * **Logs & live stats** - filter, follow and download logs; live CPU, memory, network and disk use per container
 * **Updates on a schedule** - one-step update for a project or container, plus timed update, start and stop tasks
-* **Housekeeping** - disk usage per type with cleanup, and a choice of volume for the image store
+* **Housekeeping** - disk usage per type with cleanup, a choice of volume for the image store, and backup and restore of projects and settings
 * **Coexists with Container Manager** - its own daemon, socket and image store; never touches Synology's
 
 > [!NOTE]
-> Arc Container is in beta. Requires DSM 7.x on a Linux 5.x model (kernel 5.10.55: `epyc7002`, `epyc7003`, `geminilakenk`, `icelaked`, `r1000nk` or `v1000nk`) and the Arc or Arx Loader. Images and containers are not shared with Container Manager, and both cannot publish the same host port.
+> Arc Container is in beta. Requires DSM 7.x on a Linux 5.x model (`epyc7002`, `epyc7003`, `geminilakenk`, `icelaked`, `r1000nk` or `v1000nk`) and the Arc or Arx Loader. Images and containers are not shared with Container Manager, and both cannot publish the same host port.
 > Designed to work flawlessly with the [Arc Custom Kernel](https://github.com/AuxXxilium/arc-custom) (`legacy`).
 
 <sub>📦 Package Center → Community → **Arc Container**</sub>
@@ -322,12 +325,12 @@ Run a real NVIDIA GPU on your NAS - install the driver from DSM and pass it into
 
 <p align="center"><img src="screenshots/nvidia.png" width="600" alt="NVIDIA Driver app with a Quadro P4000"></p>
 
-**Linux 5.x only** - needs a DSM kernel 5.10.55 platform: `epyc7002`, `epyc7003`, `geminilakenk`, `icelaked`, `r1000nk` or `v1000nk`. It does not install on 4.4 platforms.
+**Linux 5.x only** - needs one of the platforms `epyc7002`, `epyc7003`, `geminilakenk`, `icelaked`, `r1000nk` or `v1000nk`. It does not install on Linux 4.x platforms.
 
 * **Installs as a normal DSM package** - a small `.spk` that fetches the driver on demand instead of bundling it
 * **Pick and switch versions from a UI** - its own web UI plus a tab in Arc Control; install, start, stop, switch or remove without SSH
 * **Driver branches** - 595.x, 580.x and 470.x with a recommendation per GPU from a built-in compatibility table; on the Arc Custom Kernel, 580.x also for Maxwell, Pascal and Volta cards
-* **Platform support** - DSM 7.2+ on kernel 5.10.55 platforms (epyc7002, v1000nk, r1000nk, geminilakenk), DSM 7.4 on epyc7003 and icelaked; modules are compiled per platform
+* **Platform support** - DSM 7.2+ on epyc7002, v1000nk, r1000nk and geminilakenk, DSM 7.4 on epyc7003 and icelaked; modules are compiled per platform
 * **Stock or Arc kernel** - every driver is built for Synology's stock kernel and for the Arc Custom Kernel, and the package installs the one matching the kernel you boot; a new custom kernel needs drivers built for it, so update the loader and the package together
 * **Full CUDA / NVENC / NVDEC userspace** - including `nvidia-smi`, persistence mode and automatic device node creation
 * **Docker & Container Manager GPU support** - optional NVIDIA Container Toolkit layer that registers the `nvidia` runtime and re-asserts it after updates
@@ -349,7 +352,7 @@ A modern, fully hardware-accelerated FFmpeg for DSM - Intel Quick Sync, AMD VCN 
 <p align="center"><img src="screenshots/vcrt.png" width="600" alt="Video Compute Runtime on an Intel Wildcat Lake GPU"></p>
 
 * **Its own DSM app** - shows the FFmpeg version, the detected GPU, its acceleration methods, encoders and decoders, and converts videos in the background, by hand or automatically
-* **FFmpeg 8.1 for DSM** - installs *alongside* DSM and never patches or replaces Synology's own ffmpeg
+* **A current FFmpeg for DSM** - installs *alongside* DSM and never patches or replaces Synology's own ffmpeg
 * **Intel Quick Sync & VAAPI** - iHD and i965 drivers, Media Driver, oneVPL and OpenCL, with a legacy fallback so Gen8–Gen11 (Skylake → Ice Lake, Gemini Lake, Jasper Lake) get QSV too
 * **AMD acceleration** - Mesa radeonsi VAAPI with VCN decode *and* encode, RADV Vulkan and AMF, covering Polaris through RDNA 4, including Ryzen integrated graphics
 * **NVIDIA NVENC / NVDEC / CUDA** - compiled in, working through the NVIDIA driver package
@@ -377,21 +380,21 @@ A modern, fully hardware-accelerated FFmpeg for DSM - Intel Quick Sync, AMD VCN 
 
 An all-in-one hypervisor for your own x86-64 PC or server - virtual machines, containers and apps, installed once and managed from the browser.
 
-<p align="center"><img src="screenshots/ignis.png" width="720" alt="Ignis virtual machines page"></p>
+<p align="center"><img src="screenshots/ignis.png" width="720" alt="Ignis with the list of virtual machines"></p>
 
 * **Set up Ignis** - short wizards in plain words for the apps you want, the network for your machines, email, safe sign-in and nightly snapshots, and one for every app
 * **Router for your home network** - internet port, home network, DHCP, DNS (AdGuard Home) and firewall in four steps with Undo, plus Wake-on-LAN from the device list, service uplinks and a routing table
 * **Virtual machines** - Windows and Linux with TPM 2.0 and Secure Boot, a screen in the browser, snapshots, scheduled backups, import from ESXi, Hyper-V, VirtualBox or `.ova`, and passthrough for GPUs, NICs, controllers, USB and whole disks
 * **Containers** - Docker and compose projects with logs, live usage and updates that roll back if they fail
-* **Storage and the host** - system on one disk or a mirror, data on software RAID, disk health checks, live monitoring and history, and several hosts linked into one interface
-* **Apps from the Extensions tab** - network shares, Drive, Photos, Video Station, Surveillance, Web Station, VPN, game servers, AI and more, each updated on its own
+* **Storage and the host** - system on one disk or a mirror, data on software RAID, encryption, disk health checks, live monitoring and history, and several hosts linked into one interface
+* **Apps from the Extensions tab** - network shares, Drive, Photos, Video and Audio Station, Surveillance, Web Station, VPN, passwords, smart home, game servers, AI and more, each updated on its own
 * **DSM machines** - an app that sets up DSM virtual machines with the Arx loader and keeps the loader up to date
 * **Safe updates** - the system is replaced as a whole and the previous version stays in the boot menu, while machines, containers and app data are never touched
 
 > [!WARNING]
 > Ignis is a complete system that installs to the machine's own disks and **erases every disk you select** for it. It does not run alongside another operating system.
 
-<sub>Latest release: 26.12.13 ·
+<sub><img src="https://img.shields.io/github/v/release/AuxXxilium/ignis-hv?sort=date&display_name=release&style=flat-square&logo=github&label=" height="16" alt="Latest release"> ·
 <a href="https://github.com/AuxXxilium/ignis-hv">Repository</a> ·
 <a href="https://github.com/AuxXxilium/ignis-hv/releases/latest">Download</a></sub>
 
@@ -465,7 +468,7 @@ A UI to rule them all - the same cards, buttons, colours and dark mode for every
 | :-- | :-- |
 | [Arc Loader Beta](https://github.com/AuxXxilium/arc-beta) | Beta releases of the Arc Loader |
 | [Arc Utilities](https://github.com/AuxXxilium/arc-utils) | Tools to install, patch and activate DSM apps on Xpenology |
-| [FAQ & Wiki](https://xpenology.tech/wiki) | **Read this first** |
+| [Documentation](https://xpenology.tech/documentation) | **Read this first** |
 
 ## ⬇️ Download Arc & Arx
 
