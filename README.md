@@ -198,7 +198,7 @@ A hosted portal for your Arc systems - config backup, free DDNS, live monitoring
 
 The home of the Arc community and the place to get help - channels, a forum, a helpdesk and voice in one site.
 
-<p align="center"><img src="screenshots/ndesk.png" width="600" alt="nDesk with the arc-release channel (demo data)"></p>
+<p align="center"><img src="screenshots/ndesk.png" width="600" alt="nDesk with a conversation in a text channel (demo data)"></p>
 
 * **Release news** - announcement channels for Arc, Arx and Ignis, plus results from Arc Benchmark in #benchmark
 * **Topic channels in English and German** - Arc & Arx, Apps & More, Ignis HV and Offtopic, with replies, mentions, reactions and Markdown
