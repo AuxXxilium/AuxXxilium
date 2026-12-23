@@ -34,6 +34,7 @@ Boot loaders and apps for DSM, a full hypervisor, a browser strategy game, a tim
 | <img src="https://img.shields.io/badge/-Control-0EA5E9?style=flat-square" height="18"> | [**Arc Control**](#control) - loader config, monitoring, fan and CPU tuning right on the DSM desktop | Package Center |
 | <img src="https://img.shields.io/badge/-VMM-F59E0B?style=flat-square" height="18"> | [**Arc VMM**](#vmm) *(beta)* - QEMU/KVM hypervisor for DSM with real PCI and GPU passthrough | Package Center |
 | <img src="https://img.shields.io/badge/-Container-2496ED?style=flat-square" height="18"> | [**Arc Container**](#container) *(beta)* - container manager with its own, current Docker engine | Package Center |
+| <img src="https://img.shields.io/badge/-Proxy-C026D3?style=flat-square" height="18"> | [**Arc Proxy**](#proxy) *(beta)* - your services and containers under your own hostnames, with certificates and access rules | Package Center |
 | <img src="https://img.shields.io/badge/-AI-6366F1?style=flat-square" height="18"> | [**Arc AI**](#ai) *(beta)* - local LLMs on your NAS GPU plus the big online AI providers in one chat | Package Center |
 | <img src="https://img.shields.io/badge/-NVIDIA-76B900?style=flat-square" height="18"> | [**Syno NVIDIA Driver**](#nvidia) - NVIDIA GPU driver for DSM, with CUDA, NVENC and Docker support | Package Center |
 | <img src="https://img.shields.io/badge/-VCRT-8B5CF6?style=flat-square" height="18"> | [**Video Compute Runtime**](#vcrt) - hardware-accelerated FFmpeg for Intel, AMD and NVIDIA | Package Center |
@@ -290,6 +291,31 @@ A container manager for DSM with its own, current Docker engine - independent of
 > Designed to work flawlessly with the [Arc Custom Kernel](https://github.com/AuxXxilium/arc-custom) (`legacy`).
 
 <sub>📦 Package Center → Community → **Arc Container**</sub>
+
+<br>
+
+<a id="proxy"></a>
+
+### <img src="https://img.shields.io/badge/-Proxy-C026D3?style=flat-square" height="20"> Arc Proxy &nbsp;<img src="https://img.shields.io/badge/beta-C026D3?style=flat-square" height="18">
+
+A reverse proxy for DSM that puts your services and containers under your own hostnames, such as `photos.example.com`, and decides who gets in.
+
+<p align="center"><img src="screenshots/arc-proxy.png" width="600" alt="Arc Proxy overview with a host and its traffic"></p>
+
+* **Works with DSM, not against it** - DSM keeps ports 80 and 443 and all of its services; Arc Proxy adds each host to DSM's own reverse proxy for you
+* **Certificates** - use any certificate in DSM's store, or get one from Let's Encrypt, wildcards included, through Cloudflare, deSEC, Hetzner, IONOS or DuckDNS; it is renewed automatically before it expires
+* **DSM sign-in in front of any host** - with 2-factor authentication, for everyone with a DSM account, administrators only, or the users and groups you name
+* **Access rules** - local network only, allowed and blocked addresses, and allowed and blocked countries
+* **Protection** - rate limits per host, and a ban list for addresses with too many refused requests or failed sign-ins
+* **Per host settings** - WebSockets, headers, rules for single paths, upload limit, timeout, HSTS and the redirect from http to https
+* **Finds your containers** - suggests hosts for the containers of Arc Container and Container Manager
+* **Arc apps portal** - one address that opens the Arc apps full screen after a DSM sign-in, with tiles for your other hosts and links
+* **Statistics** - requests, errors, blocked requests, traffic and response time per host, and a list of the last requests
+
+> [!NOTE]
+> Arc Proxy is in beta. x86-64 only, DSM 7.2 and later, with the Arc or Arx Loader. A hostname works once its DNS entry points to your NAS.
+
+<sub>📦 Package Center → Community → **Arc Proxy**</sub>
 
 <br>
 
