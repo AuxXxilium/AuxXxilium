@@ -420,8 +420,7 @@ An all-in-one hypervisor for your own x86-64 PC or server - virtual machines, co
 > [!WARNING]
 > Ignis is a complete system that installs to the machine's own disks and **erases every disk you select** for it. It does not run alongside another operating system.
 
-<sub><img src="https://img.shields.io/github/v/release/AuxXxilium/ignis-hv?sort=date&display_name=release&style=flat-square&logo=github&label=" height="16" alt="Latest release"> ·
-<a href="https://github.com/AuxXxilium/ignis-hv">Repository</a> ·
+<sub><a href="https://github.com/AuxXxilium/ignis-hv">Repository</a> ·
 <a href="https://github.com/AuxXxilium/ignis-hv/releases/latest">Download</a></sub>
 
 <br>
@@ -496,14 +495,15 @@ A UI to rule them all - the same cards, buttons, colours and dark mode for every
 | [Arc Utilities](https://github.com/AuxXxilium/arc-utils) | Tools to install, patch and activate DSM apps on Xpenology |
 | [Documentation](https://xpenology.tech/documentation) | **Read this first** |
 
-## ⬇️ Download Arc & Arx
+## ⬇️ Downloads
 
 | Release | Download | Version | Downloads |
 | :-- | :-- | :-- | :-- |
-| **Stable** | [get it](https://github.com/AuxXxilium/arc/releases/latest) | ![Release](https://img.shields.io/github/v/release/AuxXxilium/arc?sort=date&display_name=release&style=flat-square&logo=github&label=) | ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arc/total?style=flat-square&logo=github&label=) |
-| **Beta** | [get it](https://github.com/AuxXxilium/arc-beta/releases/latest) | ![Release](https://img.shields.io/github/v/release/AuxXxilium/arc-beta?sort=date&display_name=release&style=flat-square&logo=github&label=) | ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arc-beta/total?style=flat-square&logo=github&label=) |
+| **Arc** | [get it](https://github.com/AuxXxilium/arc/releases/latest) | ![Release](https://img.shields.io/github/v/release/AuxXxilium/arc?sort=date&display_name=release&style=flat-square&logo=github&label=) | ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arc/total?style=flat-square&logo=github&label=) |
+| **Arc Beta** | [get it](https://github.com/AuxXxilium/arc-beta/releases/latest) | ![Release](https://img.shields.io/github/v/release/AuxXxilium/arc-beta?sort=date&display_name=release&style=flat-square&logo=github&label=) | ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arc-beta/total?style=flat-square&logo=github&label=) |
 | **Arx** | [get it](https://github.com/AuxXxilium/arx/releases/latest) | ![Release](https://img.shields.io/github/v/release/AuxXxilium/arx?sort=date&display_name=release&style=flat-square&logo=github&label=) | ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arx/total?style=flat-square&logo=github&label=) |
 | **Arc/Arx Flash** | [get it](https://github.com/AuxXxilium/arc-flash/releases/latest) | ![Release](https://img.shields.io/github/v/release/AuxXxilium/arc-flash?sort=date&display_name=release&style=flat-square&logo=github&label=) | ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arc-flash/total?style=flat-square&logo=github&label=) |
+| **Ignis** | [get it](https://github.com/AuxXxilium/ignis-hv/releases/latest) | ![Release](https://img.shields.io/github/v/release/AuxXxilium/ignis-hv?sort=date&display_name=release&style=flat-square&logo=github&label=) | ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/ignis-hv/total?style=flat-square&logo=github&label=) |
 
 Write the loader image to a USB stick with **[Arc/Arx Flash](https://github.com/AuxXxilium/arc-flash/releases/latest)** *(recommended)*, [Rufus](https://rufus.ie) or [balenaEtcher](https://etcher.balena.io). Only Arc/Arx Flash can also update a loader stick and keep its settings.
 
