@@ -249,7 +249,7 @@ A DSM app that brings loader configuration, monitoring and hardware tuning to yo
 
 A standalone QEMU/KVM hypervisor packaged for DSM - virtual machines with real PCI passthrough, without Synology's Virtual Machine Manager.
 
-<p align="center"><img src="screenshots/arc-vmm.png" width="600" alt="Arc VMM with the list of virtual machines"></p>
+<p align="center"><img src="screenshots/arc-vmm.png" width="600" alt="Arc VMM with its virtual machines"></p>
 
 * **Full VM lifecycle** - create, edit, delete, start, shut down and force off; BIOS or UEFI, NUMA split, autostart
 * **Flexible disks** - create qcow2/raw images, reuse existing ones, or hand a whole physical disk to a guest
@@ -274,7 +274,7 @@ A standalone QEMU/KVM hypervisor packaged for DSM - virtual machines with real P
 
 A container manager for DSM with its own, current Docker engine - independent of Synology's Container Manager and the Docker version it is stuck on.
 
-<p align="center"><img src="screenshots/arc-container.png" width="600" alt="Arc Container with the list of containers"></p>
+<p align="center"><img src="screenshots/arc-container.png" width="600" alt="Arc Container with its containers and apps"></p>
 
 * **Current Docker engine** - Docker's own static builds, updated with the package, so compose v2, the newer mount syntax and buildx just work
 * **1-Click apps and game servers** - popular self-hosted apps and dedicated game servers, set up with one click
@@ -300,7 +300,7 @@ A container manager for DSM with its own, current Docker engine - independent of
 
 A reverse proxy for DSM that puts your services and containers under your own hostnames, such as `photos.example.com`, and decides who gets in.
 
-<p align="center"><img src="screenshots/arc-proxy.png" width="600" alt="Arc Proxy overview with a host and its traffic"></p>
+<p align="center"><img src="screenshots/arc-proxy.png" width="600" alt="Arc Proxy overview with its addresses"></p>
 
 * **Works with DSM, not against it** - DSM keeps ports 80 and 443 and all of its services; Arc Proxy adds each host to DSM's own reverse proxy for you
 * **Certificates** - use any certificate in DSM's store, or get one from Let's Encrypt, wildcards included, through Cloudflare, deSEC, Hetzner, IONOS or DuckDNS; it is renewed automatically before it expires
