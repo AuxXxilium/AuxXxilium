@@ -15,38 +15,47 @@ Boot loaders and apps for DSM, a full hypervisor, a browser strategy game, a tim
 
 <h2 align="center">🗺️ Overview</h2>
 
-<h4 align="center">📦 Arc Ecosystem - loaders and services for DSM 7.x</h4>
+<h2 align="center">📦 Arc Ecosystem - loaders and services for DSM 7.x</h2>
 
-| Project | What it is | Links |
-| :-- | :-- | :-- |
-| <img src="https://img.shields.io/badge/-Arc-FF0000?style=flat-square" height="18"> | [**Arc**](#arc) - Redpill loader, that turns almost any x64 PC, mini-PC or VM into a DSM box from your browser | [Repo](https://github.com/AuxXxilium/arc) · [Download](https://github.com/AuxXxilium/arc/releases/latest) |
-| <img src="https://img.shields.io/badge/-Arx-B91C1C?style=flat-square" height="18"> | [**Arx**](#arx) - the evolution of Arc, set up entirely from your browser | [Repo](https://github.com/AuxXxilium/arx) · [Download](https://github.com/AuxXxilium/arx/releases/latest) |
-| <img src="https://img.shields.io/badge/-Flash-F97316?style=flat-square" height="18"> | [**Arc/Arx Flash**](#flash) - USB writer that flashes and updates loader sticks without losing settings | [Repo](https://github.com/AuxXxilium/arc-flash) · [Download](https://github.com/AuxXxilium/arc-flash/releases/latest) |
-| <img src="https://img.shields.io/badge/-Kernel-5B21B6?style=flat-square" height="18"> | [**Arc Custom Kernel**](#kernel) - DSM kernels with modern GPU, network and storage drivers | [Repo](https://github.com/AuxXxilium/arc-custom) |
-| <img src="https://img.shields.io/badge/-Connect-10B981?style=flat-square" height="18"> | [**Arc Connect**](#connect) *(beta)* - reach your NAS from anywhere without port forwarding | - |
-| <img src="https://img.shields.io/badge/-Web-2563EB?style=flat-square" height="18"> | [**Arc Web Management**](#web) - config backup, free DDNS, live monitoring and benchmarks | [Portal](https://arc.auxxxilium.tech) |
-| <img src="https://img.shields.io/badge/-nDesk-0D9488?style=flat-square" height="18"> | [**nDesk**](#ndesk) - the community and support platform: release news, forum, helpdesk and voice | [Open](https://ndesk.xpenology.tech) |
+<a href="#arc"><img align="left" src="screenshots/badges/arc.svg" alt="Arc"></a> [**Arc**](#arc) · [Repo](https://github.com/AuxXxilium/arc) · [Download](https://github.com/AuxXxilium/arc/releases/latest)<br>Redpill loader, that turns almost any x64 PC, mini-PC or VM into a DSM box from your browser<br clear="left">
 
-<h4 align="center">🖥️ DSM Apps - install from Package Center → Community</h4>
+<a href="#arx"><img align="left" src="screenshots/badges/arx.svg" alt="Arx"></a> [**Arx**](#arx) · [Repo](https://github.com/AuxXxilium/arx) · [Download](https://github.com/AuxXxilium/arx/releases/latest)<br>The evolution of Arc, set up entirely from your browser<br clear="left">
 
-| Project | What it is | Links |
-| :-- | :-- | :-- |
-| <img src="https://img.shields.io/badge/-Control-0EA5E9?style=flat-square" height="18"> | [**Arc Control**](#control) - loader config, monitoring, fan and CPU tuning right on the DSM desktop | Package Center |
-| <img src="https://img.shields.io/badge/-VMM-F59E0B?style=flat-square" height="18"> | [**Arc VMM**](#vmm) *(beta)* - QEMU/KVM hypervisor for DSM with real PCI and GPU passthrough | Package Center |
-| <img src="https://img.shields.io/badge/-Container-2496ED?style=flat-square" height="18"> | [**Arc Container**](#container) *(beta)* - container manager with its own, current Docker engine | Package Center |
-| <img src="https://img.shields.io/badge/-Proxy-C026D3?style=flat-square" height="18"> | [**Arc Proxy**](#proxy) *(beta)* - your services and containers under your own hostnames, with certificates and access rules | Package Center |
-| <img src="https://img.shields.io/badge/-AI-6366F1?style=flat-square" height="18"> | [**Arc AI**](#ai) *(beta)* - local LLMs on your NAS GPU plus the big online AI providers in one chat | Package Center |
-| <img src="https://img.shields.io/badge/-NVIDIA-76B900?style=flat-square" height="18"> | [**Syno NVIDIA Driver**](#nvidia) - NVIDIA GPU driver for DSM, with CUDA, NVENC and Docker support | Package Center |
-| <img src="https://img.shields.io/badge/-VCRT-8B5CF6?style=flat-square" height="18"> | [**Video Compute Runtime**](#vcrt) - hardware-accelerated FFmpeg for Intel, AMD and NVIDIA | Package Center |
+<a href="#flash"><img align="left" src="screenshots/badges/flash.svg" alt="Flash"></a> [**Arc/Arx Flash**](#flash) · [Repo](https://github.com/AuxXxilium/arc-flash) · [Download](https://github.com/AuxXxilium/arc-flash/releases/latest)<br>USB writer that flashes and updates loader sticks without losing settings<br clear="left">
 
-<h4 align="center">🧩 Other Projects - standalone, not tied to DSM</h4>
+<a href="#kernel"><img align="left" src="screenshots/badges/kernel.svg" alt="Kernel"></a> [**Arc Custom Kernel**](#kernel) · [Repo](https://github.com/AuxXxilium/arc-custom)<br>DSM kernels with modern GPU, network and storage drivers<br clear="left">
 
-| Project | What it is | Links |
-| :-- | :-- | :-- |
-| <img src="https://img.shields.io/badge/-Ignis-EA580C?style=flat-square" height="18"> | [**Ignis**](#ignis) - all-in-one hypervisor for VMs, containers and apps, managed from the browser | [Repo](https://github.com/AuxXxilium/ignis-hv) · [Download](https://github.com/AuxXxilium/ignis-hv/releases/latest) |
-| <img src="https://img.shields.io/badge/-Nova-7C3AED?style=flat-square" height="18"> | [**Space Nova**](#nova) - browser space strategy game in an uncharted 3D galaxy | [Repo](https://github.com/AuxXxilium/nova) |
-| <img src="https://img.shields.io/badge/-Zeiterfassung-F59E0B?style=flat-square" height="18"> | [**Zeiterfassung**](#zeiterfassung) - time tracking, jobs and work reports for trade businesses | [Repo](https://github.com/AuxXxilium/zeiterfassung) · [Download](https://github.com/AuxXxilium/zeiterfassung/releases/latest) |
-| <img src="https://img.shields.io/badge/-One_UI-DB2777?style=flat-square" height="18"> | [**One UI**](#one-ui) - the shared design system behind every Arc app | [Repo](https://github.com/AuxXxilium/one-ui) · [Demo](https://auxxxilium.github.io/one-ui/demo/) |
+<a href="#connect"><img align="left" src="screenshots/badges/connect.svg" alt="Connect"></a> [**Arc Connect**](#connect) *(beta)*<br>Reach your NAS from anywhere without port forwarding<br clear="left">
+
+<a href="#web"><img align="left" src="screenshots/badges/web.svg" alt="Web"></a> [**Arc Web Management**](#web) · [Portal](https://arc.auxxxilium.tech)<br>Config backup, free DDNS, live monitoring and benchmarks<br clear="left">
+
+<a href="#ndesk"><img align="left" src="screenshots/badges/ndesk.svg" alt="nDesk"></a> [**nDesk**](#ndesk) · [Open](https://ndesk.xpenology.tech)<br>The community and support platform: release news, forum, helpdesk and voice<br clear="left">
+
+<h2 align="center">🖥️ DSM Apps - install from Package Center → Community</h2>
+
+<a href="#control"><img align="left" src="screenshots/badges/control.svg" alt="Control"></a> [**Arc Control**](#control)<br>Loader config, monitoring, fan and CPU tuning right on the DSM desktop<br clear="left">
+
+<a href="#vmm"><img align="left" src="screenshots/badges/vmm.svg" alt="VMM"></a> [**Arc VMM**](#vmm) *(beta)*<br>QEMU/KVM hypervisor for DSM with real PCI and GPU passthrough<br clear="left">
+
+<a href="#container"><img align="left" src="screenshots/badges/container.svg" alt="Container"></a> [**Arc Container**](#container) *(beta)*<br>Container manager with its own, current Docker engine<br clear="left">
+
+<a href="#proxy"><img align="left" src="screenshots/badges/proxy.svg" alt="Proxy"></a> [**Arc Proxy**](#proxy) *(beta)*<br>Your services and containers under your own hostnames, with certificates and access rules<br clear="left">
+
+<a href="#ai"><img align="left" src="screenshots/badges/ai.svg" alt="AI"></a> [**Arc AI**](#ai) *(beta)*<br>Local LLMs on your NAS GPU plus the big online AI providers in one chat<br clear="left">
+
+<a href="#nvidia"><img align="left" src="screenshots/badges/nvidia.svg" alt="NVIDIA"></a> [**Syno NVIDIA Driver**](#nvidia)<br>NVIDIA GPU driver for DSM, with CUDA, NVENC and Docker support<br clear="left">
+
+<a href="#vcrt"><img align="left" src="screenshots/badges/vcrt.svg" alt="VCRT"></a> [**Video Compute Runtime**](#vcrt)<br>Hardware-accelerated FFmpeg for Intel, AMD and NVIDIA<br clear="left">
+
+<h2 align="center">🧩 Other Projects - standalone, not tied to DSM</h2>
+
+<a href="#ignis"><img align="left" src="screenshots/badges/ignis.svg" alt="Ignis"></a> [**Ignis**](#ignis) · [Repo](https://github.com/AuxXxilium/ignis-hv) · [Download](https://github.com/AuxXxilium/ignis-hv/releases/latest)<br>All-in-one hypervisor for VMs, containers and apps, managed from the browser<br clear="left">
+
+<a href="#nova"><img align="left" src="screenshots/badges/nova.svg" alt="Nova"></a> [**Space Nova**](#nova) · [Repo](https://github.com/AuxXxilium/nova)<br>Browser space strategy game in an uncharted 3D galaxy<br clear="left">
+
+<a href="#zeiterfassung"><img align="left" src="screenshots/badges/zeiterfassung.svg" alt="Zeiterfassung"></a> [**Zeiterfassung**](#zeiterfassung) · [Repo](https://github.com/AuxXxilium/zeiterfassung) · [Download](https://github.com/AuxXxilium/zeiterfassung/releases/latest)<br>Time tracking, jobs and work reports for trade businesses<br clear="left">
+
+<a href="#one-ui"><img align="left" src="screenshots/badges/one-ui.svg" alt="One UI"></a> [**One UI**](#one-ui) · [Repo](https://github.com/AuxXxilium/one-ui) · [Demo](https://auxxxilium.github.io/one-ui/demo/)<br>The shared design system behind every Arc app<br clear="left">
 
 <br>
 
@@ -489,21 +498,23 @@ A UI to rule them all - the same cards, buttons, colours and dark mode for every
 
 ## 🧰 More from the Arc Project
 
-| Project | Description |
-| :-- | :-- |
-| [Arc Loader Beta](https://github.com/AuxXxilium/arc-beta) | Beta releases of the Arc Loader |
-| [Arc Utilities](https://github.com/AuxXxilium/arc-utils) | Tools to install, patch and activate DSM apps on Xpenology |
-| [Documentation](https://xpenology.tech/documentation) | **Read this first** |
+[**Arc Loader Beta**](https://github.com/AuxXxilium/arc-beta)<br>Beta releases of the Arc Loader
+
+[**Arc Utilities**](https://github.com/AuxXxilium/arc-utils)<br>Tools to install, patch and activate DSM apps on Xpenology
+
+[**Documentation**](https://xpenology.tech/documentation)<br>Read this first
 
 ## ⬇️ Downloads
 
-| Release | Download | Version | Downloads |
-| :-- | :-- | :-- | :-- |
-| **Arc** | [get it](https://github.com/AuxXxilium/arc/releases/latest) | ![Release](https://img.shields.io/github/v/release/AuxXxilium/arc?sort=date&display_name=release&style=flat-square&logo=github&label=) | ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arc/total?style=flat-square&logo=github&label=) |
-| **Arc Beta** | [get it](https://github.com/AuxXxilium/arc-beta/releases/latest) | ![Release](https://img.shields.io/github/v/release/AuxXxilium/arc-beta?sort=date&display_name=release&style=flat-square&logo=github&label=) | ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arc-beta/total?style=flat-square&logo=github&label=) |
-| **Arx** | [get it](https://github.com/AuxXxilium/arx/releases/latest) | ![Release](https://img.shields.io/github/v/release/AuxXxilium/arx?sort=date&display_name=release&style=flat-square&logo=github&label=) | ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arx/total?style=flat-square&logo=github&label=) |
-| **Arc/Arx Flash** | [get it](https://github.com/AuxXxilium/arc-flash/releases/latest) | ![Release](https://img.shields.io/github/v/release/AuxXxilium/arc-flash?sort=date&display_name=release&style=flat-square&logo=github&label=) | ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arc-flash/total?style=flat-square&logo=github&label=) |
-| **Ignis** | [get it](https://github.com/AuxXxilium/ignis-hv/releases/latest) | ![Release](https://img.shields.io/github/v/release/AuxXxilium/ignis-hv?sort=date&display_name=release&style=flat-square&logo=github&label=) | ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/ignis-hv/total?style=flat-square&logo=github&label=) |
+<a href="https://github.com/AuxXxilium/arc/releases/latest"><img src="screenshots/badges/arc-small.svg" alt="Arc"></a> ![Release](https://img.shields.io/github/v/release/AuxXxilium/arc?sort=date&display_name=release&style=flat-square&logo=github&label=) ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arc/total?style=flat-square&logo=github&label=)
+
+<a href="https://github.com/AuxXxilium/arc-beta/releases/latest"><img src="screenshots/badges/arc-beta-small.svg" alt="Arc Beta"></a> ![Release](https://img.shields.io/github/v/release/AuxXxilium/arc-beta?sort=date&display_name=release&style=flat-square&logo=github&label=) ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arc-beta/total?style=flat-square&logo=github&label=)
+
+<a href="https://github.com/AuxXxilium/arx/releases/latest"><img src="screenshots/badges/arx-small.svg" alt="Arx"></a> ![Release](https://img.shields.io/github/v/release/AuxXxilium/arx?sort=date&display_name=release&style=flat-square&logo=github&label=) ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arx/total?style=flat-square&logo=github&label=)
+
+<a href="https://github.com/AuxXxilium/arc-flash/releases/latest"><img src="screenshots/badges/flash-small.svg" alt="Flash"></a> ![Release](https://img.shields.io/github/v/release/AuxXxilium/arc-flash?sort=date&display_name=release&style=flat-square&logo=github&label=) ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arc-flash/total?style=flat-square&logo=github&label=)
+
+<a href="https://github.com/AuxXxilium/ignis-hv/releases/latest"><img src="screenshots/badges/ignis-small.svg" alt="Ignis"></a> ![Release](https://img.shields.io/github/v/release/AuxXxilium/ignis-hv?sort=date&display_name=release&style=flat-square&logo=github&label=) ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/ignis-hv/total?style=flat-square&logo=github&label=)
 
 Write the loader image to a USB stick with **[Arc/Arx Flash](https://github.com/AuxXxilium/arc-flash/releases/latest)** *(recommended)*, [Rufus](https://rufus.ie) or [balenaEtcher](https://etcher.balena.io). Only Arc/Arx Flash can also update a loader stick and keep its settings.
 
