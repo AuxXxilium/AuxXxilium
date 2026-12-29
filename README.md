@@ -13,8 +13,6 @@ Boot loaders and apps for DSM, a full hypervisor, a browser strategy game, a tim
 
 </div>
 
-<h2 align="center">🗺️ Overview</h2>
-
 <h2 align="center">📦 Arc Ecosystem - loaders and services for DSM 7.x</h2>
 
 <a href="#arc"><img align="left" src="screenshots/badges/arc.svg" alt="Arc"></a> [**Arc**](#arc) · [Repo](https://github.com/AuxXxilium/arc) · [Download](https://github.com/AuxXxilium/arc/releases/latest)<br>Redpill loader, that turns almost any x64 PC, mini-PC or VM into a DSM box from your browser<br clear="left">
