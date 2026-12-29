@@ -4,7 +4,7 @@
 
 <br>
 
-## 🚀 Projects for NAS, virtualization, the web and more
+# 🚀 Projects for NAS, virtualization, the web and more
 
 Boot loaders and apps for DSM, a full hypervisor, a browser strategy game, a time tracking app and a shared UI kit.
 
