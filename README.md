@@ -6,7 +6,7 @@
 
 # 🚀 Projects for NAS, virtualization, the web and more
 
-Boot loaders and apps for DSM, a full hypervisor, two browser strategy games, a time tracking app and a shared UI kit.
+Boot loaders and apps for DSM, a full hypervisor, a desktop system in the making, two browser strategy games, a time tracking app and a shared UI kit.
 
 [![nDesk](https://img.shields.io/badge/help_%26_community-nDesk-0D9488?style=for-the-badge)](https://ndesk.xpenology.tech)
 [![Wiki](https://img.shields.io/badge/read_first-blue?style=for-the-badge&label=wiki&color=%230066CC)](https://xpenology.tech/documentation)
@@ -49,9 +49,11 @@ Boot loaders and apps for DSM, a full hypervisor, two browser strategy games, a 
 
 <a href="#ignis"><img align="left" src="screenshots/badges/ignis.svg" alt="Ignis"></a> [**Ignis**](#ignis) · [Repo](https://github.com/AuxXxilium/ignis-hv) · [Download](https://github.com/AuxXxilium/ignis-hv/releases/latest)<br>All-in-one hypervisor for VMs, containers and apps, managed from the browser<br clear="left">
 
+<a href="#ignis-dx"><img align="left" src="screenshots/badges/ignis-dx.svg" alt="Ignis DX"></a> [**Ignis DX**](#ignis-dx) · Preview<br>A desktop system for your PC with the core of Ignis, for work and games<br clear="left">
+
 <a href="#nova"><img align="left" src="screenshots/badges/nova.svg" alt="Nova"></a> [**Space Nova**](#nova) · [Repo](https://github.com/AuxXxilium/nova)<br>Browser space strategy game in an uncharted 3D galaxy<br clear="left">
 
-<a href="#empire"><img align="left" src="screenshots/badges/empire.svg" alt="Empire"></a> [**Empire Nova**](#empire) · In development<br>Medieval real-time strategy in the browser, with friends or against AI rulers<br clear="left">
+<a href="#empire"><img align="left" src="screenshots/badges/empire.svg" alt="Empire"></a> [**Empire Nova**](#empire) · Preview<br>Medieval real-time strategy in the browser, with friends or against AI rulers<br clear="left">
 
 <a href="#zeiterfassung"><img align="left" src="screenshots/badges/zeiterfassung.svg" alt="Zeiterfassung"></a> [**Zeiterfassung**](#zeiterfassung) · [Repo](https://github.com/AuxXxilium/zeiterfassung) · [Download](https://github.com/AuxXxilium/zeiterfassung/releases/latest)<br>Time tracking, jobs and work reports for trade businesses<br clear="left">
 
@@ -431,6 +433,21 @@ An all-in-one hypervisor for your own x86-64 PC or server - virtual machines, co
 
 <sub><a href="https://github.com/AuxXxilium/ignis-hv">Repository</a> ·
 <a href="https://github.com/AuxXxilium/ignis-hv/releases/latest">Download</a></sub>
+
+<br>
+
+<a id="ignis-dx"></a>
+
+### <img src="https://img.shields.io/badge/-Ignis_DX-B91C1C?style=flat-square" height="20"> Ignis DX
+
+A desktop system for your own PC, built on the core of Ignis - a real desktop drawn on the machine's own screen, in the look of Ignis. This is a preview of what is being built, there is nothing to download yet.
+
+<p align="center"><img src="screenshots/ignis-dx.png" width="720" alt="Ignis DX desktop with the Software window"></p>
+
+* **A real desktop** - windows, start menu, notifications, files and quick settings, light on memory and quick to start
+* **Programs from one place** - the Software window installs and updates apps from Flathub and shows what each of them may reach
+* **Windows games and programs** - through Proton, in a room of their own that sees none of your files
+* **Works with Ignis** - your Ignis systems are found and opened from the desktop
 
 <br>
 
