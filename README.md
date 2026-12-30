@@ -482,8 +482,11 @@ A medieval real-time strategy game for the browser, in 3D - found a town, build 
 * **Matches with friends** - up to eight realms, people and AI rulers in any mix; an invitation code is all it takes, on a PC or on a phone
 * **Ten peoples** - each with its own units, strengths and building style, from knights and seafarers to elephants and rockets
 * **An economy that works by itself** - villagers find their work, chains lead from the field to the bakery and from the mine to the armory
-* **Armies and heroes** - infantry, cavalry, archers, mages, siege engines and ships, elite units and four heroes, walls and towers
-* **A living world** - day and night, weather, seasons with a winter to prepare for, wild animals, barbarians and old places to hold
+* **Armies and heroes** - infantry, cavalry, archers, mages, siege engines and ships, healers, four heroes, walls and towers
+* **Elite units and missionaries** - two elite units for every people, each with an ability of its own, and missionaries who win over the units and buildings of others, if luck is with them
+* **Day, night and seasons** - wandering shadows and lit windows at night, weather, and a winter that wants firewood and full stores; wells help houses and fields
+* **A living world** - wild animals, barbarians, pirates, dungeons and old places to hold
+* **Easy to follow** - marks over buildings show open research and problems, a list shows what is running, and what is missing stands in red
 * **Many ways to win** - defeat the others, build a wonder or collect the most points, alone or as a team
 * **Five languages** - English, German, French, Spanish and Russian, with a short tutorial and a practice match
 
