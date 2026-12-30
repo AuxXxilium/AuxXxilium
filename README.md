@@ -47,7 +47,7 @@ Boot loaders and apps for DSM, a full hypervisor, a desktop system in the making
 
 <h2 align="center">🧩 Other Projects - standalone, not tied to DSM</h2>
 
-<a href="#ignis"><img align="left" src="screenshots/badges/ignis.svg" alt="Ignis"></a> [**Ignis**](#ignis) · [Repo](https://github.com/AuxXxilium/ignis-hv) · [Download](https://github.com/AuxXxilium/ignis-hv/releases/latest)<br>All-in-one hypervisor for VMs, containers and apps, managed from the browser<br clear="left">
+<a href="#ignis"><img align="left" src="screenshots/badges/ignis.svg" alt="Ignis HV"></a> [**Ignis HV**](#ignis) · [Repo](https://github.com/AuxXxilium/ignis-hv) · [Download](https://github.com/AuxXxilium/ignis-hv/releases/latest)<br>All-in-one hypervisor for VMs, containers and apps, managed from the browser<br clear="left">
 
 <a href="#ignis-dx"><img align="left" src="screenshots/badges/ignis-dx.svg" alt="Ignis DX"></a> [**Ignis DX**](#ignis-dx) · Preview<br>A desktop system for your PC with the core of Ignis, for work and games<br clear="left">
 
@@ -212,7 +212,7 @@ The home of the Arc community and the place to get help - channels, a forum, a h
 
 <p align="center"><img src="screenshots/ndesk.png" width="600" alt="nDesk with a conversation in a text channel (demo data)"></p>
 
-* **Release news** - announcement channels for Arc, Arx and Ignis, plus results from Arc Benchmark in #benchmark
+* **Release news** - announcement channels for Arc, Arx and Ignis HV, plus results from Arc Benchmark in #benchmark
 * **Topic channels in English and German** - Arc & Arx, Apps & More, Ignis HV and Offtopic, with replies, mentions, reactions and Markdown
 * **Forum** - questions and guides, one post per topic; the author or the team marks the answer, and similar posts show up while you write
 * **Helpdesk** - private tickets only you and the team see, with a status that moves along as you reply
@@ -241,7 +241,7 @@ A DSM app that brings loader configuration, monitoring and hardware tuning to yo
 * **Edit the loader config from DSM** - model, DSM version, serial, MACs, USB VID/PID, SataDOM, cmdline and more, with config backup
 * **Add-on management** - browse, search and toggle add-ons; get notified when a loader update is available
 * **Loader updates from DSM** - update and rebuild without rebooting into the loader, and go back to the previous version
-* **Fleet** - your other DSM systems with Arc Control and your Ignis hosts at a glance, with their status and waiting updates
+* **Fleet** - your other DSM systems with Arc Control and your Ignis HV hosts at a glance, with their status and waiting updates
 * **One-click reboot into any mode** - rebuild, update, config, recovery, automated, junior or UEFI
 * **Live monitoring and history** - CPU, RAM, clocks, power, temperatures, disk I/O, full SMART per drive, NVMe, network throughput and GPU, plus storage health, history and a weekly report
 * **CPU & power tuning that survives reboot** - thread count, governor, turbo, energy preference, P-core/E-core pinning and dynamic power saving
@@ -413,13 +413,13 @@ A modern, fully hardware-accelerated FFmpeg for DSM - Intel Quick Sync, AMD VCN 
 
 <a id="ignis"></a>
 
-### <img src="https://img.shields.io/badge/-Ignis-EA580C?style=flat-square" height="20"> Ignis
+### <img src="https://img.shields.io/badge/-Ignis_HV-EA580C?style=flat-square" height="20"> Ignis HV
 
 An all-in-one hypervisor for your own x86-64 PC or server - virtual machines, containers and apps, installed once and managed from the browser.
 
-<p align="center"><img src="screenshots/ignis.png" width="720" alt="Ignis with the list of virtual machines"></p>
+<p align="center"><img src="screenshots/ignis.png" width="720" alt="Ignis HV with the list of virtual machines"></p>
 
-* **Set up Ignis** - short wizards in plain words for the apps you want, the network for your machines, email, safe sign-in and nightly snapshots, and one for every app
+* **Assistant** - short wizards in plain words for the apps you want, the network for your machines, email, safe sign-in and nightly snapshots, and one for every app
 * **Router for your home network** - internet port, home network, DHCP, DNS (AdGuard Home) and firewall in four steps with Undo, plus Wake-on-LAN from the device list, service uplinks and a routing table
 * **Virtual machines** - Windows and Linux with TPM 2.0 and Secure Boot, a screen in the browser, snapshots, scheduled backups, import from ESXi, Hyper-V, VirtualBox or `.ova`, and passthrough for GPUs, NICs, controllers, USB and whole disks
 * **Containers** - Docker and compose projects with logs, live usage and updates that roll back if they fail
@@ -429,7 +429,7 @@ An all-in-one hypervisor for your own x86-64 PC or server - virtual machines, co
 * **Safe updates** - the system is replaced as a whole and the previous version stays in the boot menu, while machines, containers and app data are never touched
 
 > [!WARNING]
-> Ignis is a complete system that installs to the machine's own disks and **erases every disk you select** for it. It does not run alongside another operating system.
+> Ignis HV is a complete system that installs to the machine's own disks and **erases every disk you select** for it. It does not run alongside another operating system.
 
 <sub><a href="https://github.com/AuxXxilium/ignis-hv">Repository</a> ·
 <a href="https://github.com/AuxXxilium/ignis-hv/releases/latest">Download</a></sub>
@@ -447,7 +447,7 @@ A desktop system for your own PC, built on the core of Ignis - a real desktop dr
 * **A real desktop** - windows, start menu, notifications, files and quick settings, light on memory and quick to start
 * **Programs from one place** - the Software window installs and updates apps from Flathub and shows what each of them may reach
 * **Windows games and programs** - through Proton, in a room of their own that sees none of your files
-* **Works with Ignis** - your Ignis systems are found and opened from the desktop
+* **Works with Ignis HV** - your Ignis HV systems are found and opened from the desktop
 
 <br>
 
@@ -549,7 +549,7 @@ A UI to rule them all - the same cards, buttons, colours and dark mode for every
 
 <a href="https://github.com/AuxXxilium/arc-flash/releases/latest"><img src="screenshots/badges/flash-small.svg" alt="Flash"></a> ![Release](https://img.shields.io/github/v/release/AuxXxilium/arc-flash?sort=date&display_name=release&style=flat-square&logo=github&label=) ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/arc-flash/total?style=flat-square&logo=github&label=)
 
-<a href="https://github.com/AuxXxilium/ignis-hv/releases/latest"><img src="screenshots/badges/ignis-small.svg" alt="Ignis"></a> ![Release](https://img.shields.io/github/v/release/AuxXxilium/ignis-hv?sort=date&display_name=release&style=flat-square&logo=github&label=) ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/ignis-hv/total?style=flat-square&logo=github&label=)
+<a href="https://github.com/AuxXxilium/ignis-hv/releases/latest"><img src="screenshots/badges/ignis-small.svg" alt="Ignis HV"></a> ![Release](https://img.shields.io/github/v/release/AuxXxilium/ignis-hv?sort=date&display_name=release&style=flat-square&logo=github&label=) ![Downloads](https://img.shields.io/github/downloads/AuxXxilium/ignis-hv/total?style=flat-square&logo=github&label=)
 
 Write the loader image to a USB stick with **[Arc/Arx Flash](https://github.com/AuxXxilium/arc-flash/releases/latest)** *(recommended)*, [Rufus](https://rufus.ie) or [balenaEtcher](https://etcher.balena.io). Only Arc/Arx Flash can also update a loader stick and keep its settings.
 
