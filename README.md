@@ -445,7 +445,8 @@ A desktop system for your own PC, built on the core of Ignis - a real desktop dr
 <p align="center"><img src="screenshots/ignis-dx.png" width="720" alt="Ignis DX desktop with the Software window"></p>
 
 * **A real desktop** - windows, start menu, notifications, files and quick settings, light on memory and quick to start
-* **Programs from one place** - the Software window installs and updates apps from Flathub and shows what each of them may reach
+* **Programs from one place** - the Software window installs and updates apps from Flathub, a large, open store for Linux programs
+* **Your data stays yours** - every app from Flathub runs in an environment of its own, apart from the system and from other apps. It sees only what it has been allowed, not simply all your files; you see these rights before you install it and can take them back, and removing an app leaves the system as it was
 * **Windows games and programs** - through Proton, in a room of their own that sees none of your files
 * **Works with Ignis HV** - your Ignis HV systems are found and opened from the desktop
 
