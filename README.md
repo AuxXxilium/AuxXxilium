@@ -6,7 +6,7 @@
 
 # 🚀 Projects for NAS, virtualization, the web and more
 
-Boot loaders and apps for DSM, a full hypervisor, a browser strategy game, a time tracking app and a shared UI kit.
+Boot loaders and apps for DSM, a full hypervisor, two browser strategy games, a time tracking app and a shared UI kit.
 
 [![nDesk](https://img.shields.io/badge/help_%26_community-nDesk-0D9488?style=for-the-badge)](https://ndesk.xpenology.tech)
 [![Wiki](https://img.shields.io/badge/read_first-blue?style=for-the-badge&label=wiki&color=%230066CC)](https://xpenology.tech/documentation)
@@ -50,6 +50,8 @@ Boot loaders and apps for DSM, a full hypervisor, a browser strategy game, a tim
 <a href="#ignis"><img align="left" src="screenshots/badges/ignis.svg" alt="Ignis"></a> [**Ignis**](#ignis) · [Repo](https://github.com/AuxXxilium/ignis-hv) · [Download](https://github.com/AuxXxilium/ignis-hv/releases/latest)<br>All-in-one hypervisor for VMs, containers and apps, managed from the browser<br clear="left">
 
 <a href="#nova"><img align="left" src="screenshots/badges/nova.svg" alt="Nova"></a> [**Space Nova**](#nova) · [Repo](https://github.com/AuxXxilium/nova)<br>Browser space strategy game in an uncharted 3D galaxy<br clear="left">
+
+<a href="#empire"><img align="left" src="screenshots/badges/empire.svg" alt="Empire"></a> [**Empire Nova**](#empire) · In development<br>Medieval real-time strategy in the browser, with friends or against AI rulers<br clear="left">
 
 <a href="#zeiterfassung"><img align="left" src="screenshots/badges/zeiterfassung.svg" alt="Zeiterfassung"></a> [**Zeiterfassung**](#zeiterfassung) · [Repo](https://github.com/AuxXxilium/zeiterfassung) · [Download](https://github.com/AuxXxilium/zeiterfassung/releases/latest)<br>Time tracking, jobs and work reports for trade businesses<br clear="left">
 
@@ -448,6 +450,24 @@ A browser space strategy game - grow your planets, research technology, build fl
 * **Player guides** - a beginner's guide and in-depth guides for planets, buildings, research, ships, defenses, combat and exploration
 
 <sub><a href="https://github.com/AuxXxilium/nova">Repository &amp; guides</a></sub>
+
+<br>
+
+<a id="empire"></a>
+
+### <img src="https://img.shields.io/badge/-Empire-B45309?style=flat-square" height="20"> Empire Nova
+
+A medieval real-time strategy game for the browser, in 3D - found a town, build an economy, raise an army and win the land, with friends or against AI rulers. It is in development and not open to everybody yet.
+
+<p align="center"><img src="screenshots/empire-nova.png" width="720" alt="Empire Nova: a harbour town and a walled city by the sea"></p>
+
+* **Matches with friends** - up to eight realms, people and AI rulers in any mix; an invitation code is all it takes, on a PC or on a phone
+* **Ten peoples** - each with its own units, strengths and building style, from knights and seafarers to elephants and rockets
+* **An economy that works by itself** - villagers find their work, chains lead from the field to the bakery and from the mine to the armory
+* **Armies and heroes** - infantry, cavalry, archers, mages, siege engines and ships, elite units and four heroes, walls and towers
+* **A living world** - day and night, weather, seasons with a winter to prepare for, wild animals, barbarians and old places to hold
+* **Many ways to win** - defeat the others, build a wonder or collect the most points, alone or as a team
+* **Five languages** - English, German, French, Spanish and Russian, with a short tutorial and a practice match
 
 <br>
 
